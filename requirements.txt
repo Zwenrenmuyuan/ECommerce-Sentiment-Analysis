@@ -1,0 +1,9 @@
+# PyTorch 安装说明：请参考 README.md 中的"环境配置"部分，根据您的 CUDA 版本选择对应的安装命令
+# PyTorch>=2.0.0 推荐
+
+transformers>=4.30.0
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+tqdm>=4.65.0
+jieba>=0.42.1
